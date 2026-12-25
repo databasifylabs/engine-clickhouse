@@ -5,35 +5,35 @@
     "clickhouse-26.3": {
       "engine": "clickhouse",
       "line": "26.3",
-      "release": "26.3.70.5",
+      "release": "26.3.81.11",
       "base": {
         "image": "clickhouse/clickhouse-server",
-        "tag": "26.3.70.5",
-        "digest": "sha256:f467bd4517a270c55c616ae9ad95eb53dd8f363ec9e0134b7cef0057a4243dae"
+        "tag": "26.3.81.11",
+        "digest": "sha256:3ac485974445bce0c173af84e4b32b8b5d86ba8c7f20daa0ded1ecd44184b8d8"
       },
       "packages": {
         "procps": "2:3.3.17-6ubuntu2.1",
         "iproute2": "5.15.0-1ubuntu2.2",
-        "jq": "1.6-2.1ubuntu3.2",
-        "curl": "7.81.0-1ubuntu1.30",
-        "openssl": "3.0.2-0ubuntu1.30"
+        "jq": "1.6-2.1ubuntu3.4",
+        "curl": "7.81.0-1ubuntu1.32",
+        "openssl": "3.0.2-0ubuntu1.31"
       }
     },
     "clickhouse-26.8": {
       "engine": "clickhouse",
       "line": "26.8",
-      "release": "26.8.45.6",
+      "release": "26.8.71.3",
       "base": {
         "image": "clickhouse/clickhouse-server",
-        "tag": "26.8.45.6",
-        "digest": "sha256:7a5c190c9cc314f703631bfe7d3ccc03a2e79fddc6ca5310d54fa88dd50e6136"
+        "tag": "26.8.71.3",
+        "digest": "sha256:1f944e04fe3c061eeec1c271a19a67bdfa814c0bc49ed1918d310abee3ca04dd"
       },
       "packages": {
         "procps": "2:3.3.17-6ubuntu2.1",
         "iproute2": "5.15.0-1ubuntu2.2",
-        "jq": "1.6-2.1ubuntu3.2",
-        "curl": "7.81.0-1ubuntu1.30",
-        "openssl": "3.0.2-0ubuntu1.30"
+        "jq": "1.6-2.1ubuntu3.4",
+        "curl": "7.81.0-1ubuntu1.32",
+        "openssl": "3.0.2-0ubuntu1.31"
       }
     }
   }
